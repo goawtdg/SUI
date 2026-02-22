@@ -1,0 +1,38 @@
+{
+  "name": "clawguard",
+  "version": "0.1.0",
+  "description": "ClawGuard OpenClaw Plugin - Sui Move Skill security shell + Wallet Air-Gap",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "openclaw": {
+    "extensions": ["./dist/index.js"]
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "build:tsc": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": { "@clawguard/sdk": "file:../clawguard-sdk" },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "openclaw": "*"
+  },
+  "files": [
+    "src/",
+    "dist/",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "clawguard",
+    "sui",
+    "security",
+    "wallet"
+  ]
+}

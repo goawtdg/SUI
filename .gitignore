@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.clawguard-traces/
+*.log
+.env
+.env.local
+Move.lock
+Published.toml
+contracts/clawguard/sui-repo/
+contracts/clawguard/sui-archive.zip
+contracts/clawguard/sui-*/
+contracts/clawguard/build/

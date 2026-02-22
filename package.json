@@ -1,0 +1,12 @@
+{
+  "name": "clawguard",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "build": "npm run build -w @clawguard/sdk && npm run build -w @clawguard/middleware && npm run build -w @clawguard/plugin",
+    "middleware": "npm run start -w @clawguard/middleware",
+    "middleware:dev": "npm run dev -w @clawguard/middleware",
+    "verify": "node scripts/verify.js"
+  }
+}

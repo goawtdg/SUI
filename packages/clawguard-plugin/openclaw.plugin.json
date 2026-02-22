@@ -1,0 +1,44 @@
+{
+  "id": "clawguard",
+  "name": "ClawGuard",
+  "description": "Sui Move Skill security shell + Wallet Air-Gap. Check skills against chain registry before execution; generate signed transfer intents.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "middlewareUrl": {
+        "type": "string",
+        "description": "ClawGuard Middleware URL (e.g. http://localhost:3001)",
+        "default": "http://localhost:3001"
+      },
+      "maxRiskTolerance": {
+        "type": "number",
+        "description": "Max risk score (0-100) to allow execution",
+        "default": 80
+      },
+      "packageId": {
+        "type": "string",
+        "description": "ClawGuard contract Package ID (enables gate PTB in clawguard_signed_transfer)"
+      },
+      "registryId": {
+        "type": "string",
+        "description": "SkillRegistry object ID (required with packageId for gate PTB)"
+      },
+      "rpcUrl": {
+        "type": "string",
+        "description": "Sui RPC URL (e.g. https://fullnode.testnet.sui.io)",
+        "default": "https://fullnode.testnet.sui.io"
+      },
+      "agentId": {
+        "type": "string",
+        "description": "Agent/skill identifier for execution context (default: openclaw)",
+        "default": "openclaw"
+      },
+      "sender": {
+        "type": "string",
+        "description": "Wallet address that will sign the gate PTB (required for math-enforced transfer); or set CLAWGUARD_SENDER env"
+      }
+    }
+  }
+}

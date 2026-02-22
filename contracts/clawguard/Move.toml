@@ -1,0 +1,9 @@
+[package]
+name = "clawguard"
+edition = "2024.beta"
+
+[addresses]
+clawguard = "0x0"
+
+[dependencies]
+# std 与 sui 由当前 Sui 工具链隐式提供，勿在此声明
